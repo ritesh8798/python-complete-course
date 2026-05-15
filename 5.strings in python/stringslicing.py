@@ -1,0 +1,10 @@
+a = "python for all"
+print(a[5])
+print(a[0:14:1])
+print(a[:6])
+print(a[-7::2])
+print(a[-10])
+print(a[-14:])
+print(a[::])
+print(a[:-1])
+print(a[::-1])

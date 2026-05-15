@@ -1,0 +1,17 @@
+l1 =[['hello','world'],[1,2,3,4,5,6]]
+print(l1)
+print(len(l1))
+print(l1[0][1])
+print(l1[0][0])
+print(l1[1][0])
+print(l1[1][2])
+print(l1[1][3])
+print(l1[1][5])
+l1.append(["true","false"])
+print(l1)
+matrix = [[1,2,3],[4,5,6],[7,8,9]]
+print(matrix[2][0])
+print(matrix[2][1])
+print(matrix[1][2])
+print(matrix[1][1])
+print(matrix[0][0])

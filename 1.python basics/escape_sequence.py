@@ -1,0 +1,5 @@
+print("hello world\n hello \"ritesh\"")
+print("line a \n line b \n line c")
+print("india\tdelhi\nrajasthan\tjaipur\nuttarpradesh\tlucknow")
+print("this is backslash\\")
+print("india \ bharat \ hindustan")

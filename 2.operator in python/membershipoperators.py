@@ -1,0 +1,11 @@
+name = "ritesh sharma"
+print("a" in name)
+print("w" in name)
+print("h" in name)
+print("l" in name)
+print("ma" in name)
+print("a" not in name)
+print("r" not in name)
+print("sh" not in name)
+print("g" not in name)
+print("x" not in name)
